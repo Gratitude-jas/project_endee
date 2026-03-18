@@ -1,0 +1,5 @@
+FROM ubuntu:22.04
+WORKDIR /app
+COPY ndd-api /app/ndd-api
+EXPOSE 8080
+CMD ["./ndd-api", "--server-type", "api", "--port", "8080"]
