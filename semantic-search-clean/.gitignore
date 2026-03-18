@@ -1,0 +1,18 @@
+# Build folders
+/build/
+CMakeFiles/
+CMakeCache.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Docker logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
